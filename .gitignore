@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/editorial.md
+!/backlog.md
+!/CHANGELOG.md
+!/chapters/
+/chapters/*
+!/chapters/[0-9][0-9][0-9]-*.md
+!/chapters/__[0-9][0-9][0-9]-*.md
+.env
+.env.*
