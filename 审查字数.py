@@ -2,7 +2,7 @@ from pathlib import Path
 import re,sys
 ROOT=Path(__file__).resolve().parent
 def body(p):
-    s=re.split(r"(?m)^##\s*资料与注释\s*$",p.read_text(encoding="utf-8-sig"))[0]
+    s=re.split(r"(?m)^##\s*(?:资料与注释|参考资料)\s*$",p.read_text(encoding="utf-8-sig"))[0]
     s=re.sub(r"(?ms)^```.*?^```[^\n]*","",s)
     s=re.sub(r"(?m)^#{1,6}\s+.*$|^\[\^.*?\]:.*$","",s)
     s=re.sub(r"!\[.*?\]\(.*?\)|`[^`]*`","",s)
